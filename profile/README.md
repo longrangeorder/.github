@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://www.longrangeorder.com/favicon.svg" width="72" alt="长程有序 LRO">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/longrangeorder/.github/main/profile/assets/lro-lockup-white.png">
+  <img src="https://raw.githubusercontent.com/longrangeorder/.github/main/profile/assets/lro-lockup-dark.png" width="220" alt="长程有序 LRO">
+</picture>
 
 [官网](https://www.longrangeorder.com/) · [English](https://www.longrangeorder.com/en/) · [项目合作](mailto:dev@longrangeorder.com) · [加入我们](mailto:joinus@longrangeorder.com)
 
